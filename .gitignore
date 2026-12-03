@@ -1,0 +1,12 @@
+venv311/
+.env
+__pycache__/
+data/
+
+# Root virtual environment files
+Lib/
+Scripts/
+Include/
+pip
+py
+pyvenv.cfg
